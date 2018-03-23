@@ -24,7 +24,7 @@ QGIS Server layers
 | Present Ecological State, Ecological Importance & Ecological Sensitivity (PES, EI & ES)     | Content Cell  |           
 | South African Atlas of Climatology and Agrohydrology | Content Cell  |           |
 |Geomorphological Zones    | Content Cell  |           |
-| Rivers 500k | Content Cell  |           |
+| Rivers 500k | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |rivers500k           |
 | Rivers Nfepa attributes     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  rivers-nfepa-2011         |
 
 # Geoserver Layers
