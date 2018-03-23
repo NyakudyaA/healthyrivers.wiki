@@ -11,7 +11,7 @@ QGIS Server layers
 |Secondary Catchment | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Secondary_catchment_area         |
 | Tertiary Catchment     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Tertiary_catchment_area         |
 | Quaternary Catchment | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Quaternary_catchment_area          |
-| Quinary Catchment     | Content Cell  |           |
+| Quinary Catchment     | Content|           |
 | Ecoregion Level I | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Ecoregion1          |
 | Ecoregion Level II    | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Ecoregion2         |
 | Water Chemistry Management Region | Content Cell  |           |
