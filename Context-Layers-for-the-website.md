@@ -1,17 +1,19 @@
 # Introduction
 This page aims to show links for data that has been published by either QGIS server or Geoserver. Most of the layers will be served by QGIS server. Raster layers are generally big and consume a lot of resources so will be served by Geoserver which has inbuilt caching. Other vector layers which are also very big and contains a lot of detail will be served by GeoServer.
 
+QGIS Server layers
+
 | Layer name  | base Url      |published Layer name|
 | ------------- | ------------- |-----------|
-| Provinces     | Content Cell  |           |
-| Water Management Area | Content Cell  |           |
-| Primary Catchment    | Content Cell  |           |
-|Secondary Catchment | Content Cell  |           |
-| Tertiary Catchment     | Content Cell  |           |
-| Quaternary Catchment | Content Cell  |           |
+| Provinces     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | sa_provinces          |
+| Water Management Area | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | water_management_area          |
+| Primary Catchment    | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Primary_catchment_area          |
+|Secondary Catchment | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Secondary_catchment_area         |
+| Tertiary Catchment     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Tertiary_catchment_area         |
+| Quaternary Catchment | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Quaternary_catchment_area          |
 | Quinary Catchment     | Content Cell  |           |
-| Ecoregion Level I | Content Cell  |           |
-| Ecoregion Level II    | Content Cell  |           |
+| Ecoregion Level I | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Ecoregion1          |
+| Ecoregion Level II    | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Ecoregion2         |
 | Water Chemistry Management Region | Content Cell  |           |
 |Koppen Climate Zones     | Content Cell  |           |
 | Geology | Content Cell  |           |
@@ -23,7 +25,7 @@ This page aims to show links for data that has been published by either QGIS ser
 | South African Atlas of Climatology and Agrohydrology | Content Cell  |           |
 |Geomorphological Zones    | Content Cell  |           |
 | Rivers 500k | Content Cell  |           |
-| Rivers Nfepa attributes     | Content Cell  |           |
+| Rivers Nfepa attributes     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  rivers-nfepa-2011         |
 
 # Geoserver Layers
 | Layer name  | base Url      |published Layer name|
