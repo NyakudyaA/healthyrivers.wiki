@@ -33,6 +33,6 @@ QGIS Server layers
 | 2014 South African National Landcover | http://maps.kartoza.com/geoserver/  |  kartoza:south_africa_landcover         |
 | 2014 Western Cape Revised Landcover    |http://maps.kartoza.com/geoserver/  | kartoza:wc_landcover          |
 | Shuttle Radar Topography Mission (SRTM) - elevation data     |http://maps.kartoza.com/geoserver/  | kartoza:south_africa_dem          |
-| Farm boundaries | http://maps.kartoza.com/geoserver/  |  kartoza:erf         |
+| Farm boundaries | http://maps.kartoza.com/geoserver/  |  kartoza:farm_portion        |
 
 
