@@ -5,15 +5,15 @@ QGIS Server layers
 
 | Layer name  | base Url      |published Layer name|
 | ------------- | ------------- |-----------|
-| Provinces     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | sa_provinces          |
-| Water Management Area | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | water_management_area          |
-| Primary Catchment    | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Primary_catchment_area          |
-|Secondary Catchment | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Secondary_catchment_area         |
-| Tertiary Catchment     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Tertiary_catchment_area         |
-| Quaternary Catchment | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Quaternary_catchment_area          |
+| Provinces     | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  | sa_provinces          |
+| Water Management Area | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  | water_management_area          |
+| Primary Catchment    | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  | Primary_catchment_area          |
+|Secondary Catchment | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  |  Secondary_catchment_area         |
+| Tertiary Catchment     | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  |  Tertiary_catchment_area         |
+| Quaternary Catchment | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  | Quaternary_catchment_area          |
 | Quinary Catchment     | Content|           |
-| Ecoregion Level I | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  | Ecoregion1          |
-| Ecoregion Level II    | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  Ecoregion2         |
+| Ecoregion Level I | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  | Ecoregion1          |
+| Ecoregion Level II    | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  |  Ecoregion2         |
 | Water Chemistry Management Region | Content Cell  |           |
 |Koppen Climate Zones     | Content Cell  |           |
 | Geology | Content Cell  |           |
@@ -24,8 +24,8 @@ QGIS Server layers
 | Present Ecological State, Ecological Importance & Ecological Sensitivity (PES, EI & ES)     | Content Cell  |           
 | South African Atlas of Climatology and Agrohydrology | Content Cell  |           |
 |Geomorphological Zones    | Content Cell  |           |
-| Rivers 500k | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |rivers500k           |
-| Rivers Nfepa attributes     | http://78.47.103.84/web/?map=/web/kartoza/kartoza.qgs  |  rivers-nfepa-2011         |
+| Rivers 500k | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  |rivers500k           |
+| Rivers Nfepa attributes     | http://maps.kartoza.com/web/?map=/web/kartoza/kartoza.qgs  |  rivers-nfepa-2011         |
 
 # Geoserver Layers
 | Layer name  | base Url      |published Layer name|
